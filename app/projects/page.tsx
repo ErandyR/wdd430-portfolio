@@ -2,7 +2,6 @@
 import Link from "next/link";
 import { Suspense } from "react";
 
-import { deleteProject } from "./actions";
 import ProjectSearch from "@/components/ProjectSearch";
 import Pagination from "@/components/Pagination";
 
@@ -99,23 +98,6 @@ async function ProjectsResults({
                                     </a>
                                 )}
                             </div>
-                            <div className="mt-5 flex flex-wrap items-center gap-3">
-                                <Link
-                                    href={`/projects/${project.id}/edit`}
-                                    className="rounded-lg border border-blue-600 px-4 py-2 font-medium text-blue-600 transition hover:bg-blue-50 dark:hover:bg-gray-800"
-                                >
-                                    Edit Project
-                                </Link>
-
-                                <form action={deleteProject.bind(null, project.id.toString())}>
-                                    <button
-                                        type="submit"
-                                        className="rounded-lg border border-red-600 px-4 py-2 font-medium text-red-600 transition hover:bg-red-50 dark:hover:bg-red-950"
-                                    >
-                                        Delete Project
-                                    </button>
-                                </form>
-                            </div>
                         </article>
                     ))
                 ) : (
@@ -209,13 +191,6 @@ export default function ProjectsPage({
                             description, or technology.
                         </p>
                     </div>
-
-                    <Link
-                        href="/projects/create"
-                        className="rounded-lg bg-blue-600 px-5 py-3 font-medium text-white transition hover:bg-blue-700"
-                    >
-                        + Add Project
-                    </Link>
                 </header>
 
                 {/* Search input */}

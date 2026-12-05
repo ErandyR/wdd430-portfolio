@@ -9,7 +9,7 @@ export default function About() {
       </h1>
 
       <p className="mb-8 text-lg text-gray-600">
-        I'm a software developer passionate about building
+        I&apos;m a software developer passionate about building
         useful applications and learning new technologies.
         My interests include web development, software
         engineering, and cloud computing.

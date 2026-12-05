@@ -19,7 +19,7 @@ export default function Home() {
           </h1>
 
           <p className="text-lg text-gray-700">
-            I'm a full-stack developer learning Next.js and React. Here are some of my recent projects.
+            I&apos;m a full-stack developer learning Next.js and React. Here are some of my recent projects.
           </p>
         </section>
 

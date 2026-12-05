@@ -11,6 +11,7 @@ export interface Project {
     technologies: string[];
     link: string | null;
     demo_link: string | null;
+    year_completed: number | null;
 }
 
 // Validate and normalize search query

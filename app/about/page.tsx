@@ -1,5 +1,10 @@
-
+import type { Metadata } from "next";
 import SkillCard from "@/components/SkillCard";
+
+export const metadata: Metadata = {
+  title: "About Me",
+  description: "Learn more about my background, interests, and technical skills in software development and web technologies.",
+};
 
 export default function About() {
   return (

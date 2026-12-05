@@ -1,3 +1,9 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "Open Source Projects",
+    description: "Explore my personal software projects, experiments, and open-source contributions, including MandarinMe, a Mandarin Chinese learning application.",
+};
 
 export default function OpenSourcePage() {
 

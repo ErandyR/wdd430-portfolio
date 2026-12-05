@@ -1,7 +1,13 @@
-
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import SchoolProjectList from "@/components/SchoolProjectList";
 import ProjectCardSkeleton from "@/components/ProjectCardSkeleton";
+
+export const metadata: Metadata = {
+    title: "School Projects",
+    description:
+        "Explore software development projects created during my academic studies, showcasing programming skills, software architecture, and practical experience.",
+};
 
 export default function SchoolProjectsPage() {
     return (

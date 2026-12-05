@@ -1,4 +1,4 @@
-
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 
@@ -9,6 +9,11 @@ import {
     fetchFilteredProjects,
     fetchProjectsPages,
 } from "@/lib/projects-db";
+
+export const metadata: Metadata = {
+    title: "Projects",
+    description: "Explore my portfolio of web development projects, including personal applications, open-source contributions, and academic software projects.",
+};
 
 interface ProjectsPageProps {
     searchParams: Promise<{
